@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Energy RAG Assistant + Auth0 (versión sencilla)
 
 El RAG original con inicio de sesión OIDC. Todos los usuarios autenticados pueden subir PDF, procesarlos y conversar con el asistente. Los PDF subidos, el índice FAISS y el historial son propios de la sesión; no hay una biblioteca documental compartida. No hay roles, RBAC, Actions ni API de gestión de Auth0.
@@ -44,3 +45,6 @@ Antes de iniciar sesión no debe aparecer la subida de archivos. Inicia sesión 
 Streamlit gestiona el protocolo OIDC, `st.login()` inicia el flujo y `st.user` ofrece los datos de identidad. `st.stop()` impide ejecutar el RAG si no hay sesión válida. `st.logout()` cierra la sesión de la aplicación; el cierre de sesión en el proveedor y otras pestañas depende del proveedor/Streamlit. La caducidad se comprueba al ejecutar el script. Se mantiene la CLI `main.py` original para uso local, fuera de Auth0. No es un despliegue de producción. No se incluyen credenciales, entorno virtual ni modelos descargados.
 
 Documentación: https://docs.streamlit.io/develop/concepts/connections/authentication
+=======
+# energy-rag-assistant-with-Auth0
+>>>>>>> 3b7769dacb0253ccd650d3bd7383995e2c3f5307
